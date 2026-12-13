@@ -19,7 +19,7 @@ Also: [semantic movie search](https://github.com/ritiknagdeve/movie-vector-searc
 
 ### Tech I use
 
-**Frontend:** React, Next.js, TypeScript, Redux Toolkit, Tailwind CSS, shadcn/ui, React Flow, Three.js
-**Backend:** Node.js, Express, FastAPI, GraphQL (Apollo), Prisma, PostgreSQL, MongoDB, Firebase
-**AI:** Gemini, OpenAI, Hugging Face embeddings, vector search
-**Tooling:** Vite, Vitest, Vercel, Inngest, Puppeteer
+- **Frontend:** React, Next.js, TypeScript, Redux Toolkit, Tailwind CSS, shadcn/ui, React Flow, Three.js
+- **Backend:** Node.js, Express, FastAPI, GraphQL (Apollo), Prisma, PostgreSQL, MongoDB, Firebase
+- **AI:** Gemini, OpenAI, Hugging Face embeddings, vector search
+- **Tooling:** Vite, Vitest, Vercel, Inngest, Puppeteer
